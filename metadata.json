@@ -1,0 +1,6 @@
+{
+  "name": "SightMate AI",
+  "description": "See the world through AI. An accessible visual assistant that turns camera frames, photos, and videos into concise, honest spoken descriptions.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
